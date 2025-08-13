@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Resume Builder</title>
+    <meta name="description"
+        content="Privacy Policy for Resume Builder resume builder app. Learn how we protect your data with local storage and no third-party sharing.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Privacy Policy - Resume Builder">
+    <meta property="og:description"
+        content="Privacy Policy for Resume Builder resume builder app. Learn how we protect your data with local storage and no third-party sharing.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Resume Builder">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Privacy Policy - Resume Builder">
+    <meta name="twitter:description"
+        content="Privacy Policy for Resume Builder resume builder app. Learn how we protect your data with local storage and no third-party sharing.">
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Privacy Policy - Resume Builder",
+        "description": "Privacy Policy for Resume Builder resume builder app. Learn how we protect your data with local storage and no third-party sharing.",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Yize Tech"
+        },
+        "mainEntity": {
+            "@type": "PrivacyPolicy",
+            "name": "Privacy Policy",
+            "about": "Resume Builder resume builder application"
+        }
+    }
+    </script>
+
+    <style>
+        /* Reset and Base Styles */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            /* Light mode colors */
+            --color-bg: #ffffff;
+            --color-surface: #f8fafc;
+            --color-border: #e2e8f0;
+            --color-text-primary: #1e293b;
+            --color-text-secondary: #64748b;
+            --color-text-muted: #94a3b8;
+            --color-accent: #3b82f6;
+            --color-accent-hover: #2563eb;
+            --color-success: #10b981;
+            --color-warning: #f59e0b;
+
+            /* Typography */
+            --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            --font-family-mono: 'SF Mono', Monaco, Inconsolata, 'Roboto Mono', Consolas, 'Courier New', monospace;
+
+            /* Spacing */
+            --spacing-xs: 0.25rem;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 1rem;
+            --spacing-lg: 1.5rem;
+            --spacing-xl: 2rem;
+            --spacing-2xl: 3rem;
+            --spacing-3xl: 4rem;
+
+            /* Layout */
+            --border-radius: 0.5rem;
+            --border-radius-lg: 1rem;
+            --container-max-width: 1024px;
+            --header-height: 4rem;
+        }
+
+        /* Dark mode */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --color-bg: #0f172a;
+                --color-surface: #1e293b;
+                --color-border: #334155;
+                --color-text-primary: #f1f5f9;
+                --color-text-secondary: #cbd5e1;
+                --color-text-muted: #94a3b8;
+                --color-accent: #60a5fa;
+                --color-accent-hover: #3b82f6;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-family-base);
+            line-height: 1.6;
+            color: var(--color-text-primary);
+            background-color: var(--color-bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Container */
+        .container {
+            max-width: var(--container-max-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 0 var(--spacing-xl);
+            }
+        }
+
+        /* Header */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: var(--color-bg);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--color-border);
+            height: var(--header-height);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .logo::before {
+            content: "📄";
+            font-size: 1.5rem;
+        }
+
+        .nav {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .nav {
+                display: flex;
+                gap: var(--spacing-lg);
+            }
+        }
+
+        .nav-link {
+            color: var(--color-text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+            padding: var(--spacing-sm) var(--spacing-md);
+            border-radius: var(--border-radius);
+        }
+
+        .nav-link:hover,
+        .nav-link:focus {
+            color: var(--color-accent);
+            background-color: var(--color-surface);
+        }
+
+        /* Mobile menu button */
+        .menu-button {
+            display: block;
+            background: none;
+            border: none;
+            color: var(--color-text-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: var(--spacing-sm);
+            border-radius: var(--border-radius);
+        }
+
+        @media (min-width: 768px) {
+            .menu-button {
+                display: none;
+            }
+        }
+
+        /* Main Content */
+        .main {
+            padding-top: var(--spacing-xl);
+            padding-bottom: var(--spacing-3xl);
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            margin-bottom: var(--spacing-3xl);
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-md);
+            line-height: 1.2;
+        }
+
+        @media (min-width: 768px) {
+            .hero-title {
+                font-size: 3.5rem;
+            }
+        }
+
+        .hero-subtitle {
+            font-size: 1.125rem;
+            color: var(--color-text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Content sections */
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .section {
+            margin-bottom: var(--spacing-3xl);
+        }
+
+        .section-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-lg);
+            padding-bottom: var(--spacing-sm);
+            border-bottom: 2px solid var(--color-border);
+        }
+
+        .subsection-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            margin-top: var(--spacing-xl);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .text {
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .text strong {
+            color: var(--color-text-primary);
+            font-weight: 600;
+        }
+
+        /* Lists */
+        .list {
+            margin: var(--spacing-md) 0;
+            padding-left: var(--spacing-xl);
+        }
+
+        .list li {
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-text-secondary);
+        }
+
+        /* Callout box */
+        .callout {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--border-radius-lg);
+            padding: var(--spacing-lg);
+            margin: var(--spacing-xl) 0;
+            border-left: 4px solid var(--color-accent);
+        }
+
+        .callout-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .callout-text {
+            color: var(--color-text-secondary);
+        }
+
+        /* Links */
+        a {
+            color: var(--color-accent);
+            text-decoration-color: transparent;
+            transition: all 0.2s ease;
+        }
+
+        a:hover,
+        a:focus {
+            color: var(--color-accent-hover);
+            text-decoration-color: currentColor;
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            margin-bottom: var(--spacing-lg);
+            border: 1px solid var(--color-border);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background-color: var(--color-surface);
+            padding: var(--spacing-lg);
+            font-weight: 600;
+            color: var(--color-text-primary);
+            border: none;
+            width: 100%;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.2s ease;
+        }
+
+        .faq-question:hover {
+            background-color: var(--color-border);
+        }
+
+        .faq-answer {
+            padding: var(--spacing-lg);
+            background-color: var(--color-bg);
+        }
+
+        /* Contact section */
+        .contact-info {
+            background-color: var(--color-surface);
+            border-radius: var(--border-radius-lg);
+            padding: var(--spacing-xl);
+            text-align: center;
+            margin: var(--spacing-xl) 0;
+        }
+
+        .contact-email {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--color-accent);
+            text-decoration: none;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--color-surface);
+            border-top: 1px solid var(--color-border);
+            padding: var(--spacing-xl) 0;
+            margin-top: var(--spacing-3xl);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer-content {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                text-align: left;
+            }
+        }
+
+        .footer-text {
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Print styles */
+        @media print {
+
+            .header,
+            .menu-button {
+                display: none !important;
+            }
+
+            .main {
+                padding-top: 0;
+            }
+
+            body {
+                font-size: 12pt;
+                line-height: 1.4;
+                color: #000;
+                background: #fff;
+            }
+
+            .section {
+                page-break-inside: avoid;
+                margin-bottom: 1.5rem;
+            }
+
+            .section-title {
+                font-size: 14pt;
+                margin-bottom: 0.75rem;
+            }
+
+            .callout {
+                border: 1px solid #ccc;
+                background: #f9f9f9;
+                page-break-inside: avoid;
+            }
+
+            a {
+                color: #000;
+                text-decoration: underline;
+            }
+
+            .footer {
+                margin-top: 2rem;
+                border-top: 1px solid #ccc;
+            }
+        }
+
+        /* Focus styles for accessibility */
+        *:focus {
+            outline: 2px solid var(--color-accent);
+            outline-offset: 2px;
+        }
+
+        /* Skip to main content */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: var(--color-accent);
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            border-radius: 4px;
+            z-index: 1000;
+        }
+
+        .skip-link:focus {
+            top: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <a href="#top" class="logo" aria-label="Resume Builder Home">
+                    Resume Builder
+                </a>
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <a href="#privacy-policy" class="nav-link">Privacy Policy</a>
+                    <a href="#faq" class="nav-link">FAQ</a>
+                    <a href="#terms" class="nav-link">Terms</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <button class="menu-button" aria-label="Open navigation menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="main" role="main">
+        <div class="container">
+            <section class="hero">
+                <h1 class="hero-title">Privacy Policy — Resume Builder</h1>
+                <p class="hero-subtitle">
+                    Your privacy matters. Learn how we protect your data with local storage and no third-party sharing.
+                </p>
+            </section>
+
+            <div class="content">
+                <section id="privacy-policy" class="section">
+                    <h2 class="section-title">Privacy Policy</h2>
+
+                    <div>
+                        <h3 class="subsection-title">Introduction & Scope</h3>
+                        <p class="text">
+                            This Privacy Policy describes how <strong>Yize Tech</strong> ("we," "our,"
+                            or "us") collects, uses, and protects information when you use the <strong>Resume
+                                Builder</strong> mobile application ("the App"). This policy applies to the App
+                            available through Google Play Store and covers all features and services provided within the
+                            App.
+                        </p>
+                        <p class="text">
+                            Resume Builder is designed with privacy in mind. All your resume data is stored locally on
+                            your device, giving you complete control over your personal information.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">What Data We Collect</h3>
+                        <p class="text">We collect only the information you voluntarily provide while using the App:</p>
+                        <ul class="list">
+                            <li><strong>Resume Content:</strong> Personal information, work experience, education,
+                                skills, and other content you enter into your resume</li>
+                            <li><strong>Profile Information:</strong> Name, contact details, and profile photos you
+                                choose to include</li>
+                            <li><strong>Template Selections:</strong> Your choices of resume templates and formatting
+                                preferences</li>
+                            <li><strong>App Settings:</strong> Your preferences for app functionality and display
+                                options</li>
+                        </ul>
+                        <p class="text">
+                            <strong>We do not collect:</strong> Device identifiers, location data, contacts, browsing
+                            history, or any data from other apps on your device.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">How Data is Stored, Retained, and Controlled</h3>
+                        <p class="text">
+                            <strong>Local Storage Only:</strong> All your data is stored locally on your device using
+                            SQLite database technology. No information is transmitted to our servers or any cloud
+                            services by default.
+                        </p>
+                        <p class="text">
+                            <strong>Data Retention:</strong> Your data remains on your device for as long as you keep
+                            the App installed. You have complete control to edit, export, or delete your data at any
+                            time through the App's interface.
+                        </p>
+                        <p class="text">
+                            <strong>User Control:</strong> You can:
+                        </p>
+                        <ul class="list">
+                            <li>Edit or update any information in your resumes</li>
+                            <li>Export your resumes as PDF files</li>
+                            <li>Delete individual resumes or all data within the App</li>
+                            <li>Uninstall the App to remove all associated data</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Device Permissions</h3>
+                        <p class="text">The App may request the following optional permissions:</p>
+                        <ul class="list">
+                            <li><strong>Storage/Media Access:</strong> To export PDF files to your device's storage and
+                                to access photos for your resume profile picture</li>
+                        </ul>
+                        <p class="text">
+                            These permissions are entirely optional and the App will function without them. You can
+                            manage these permissions through your device settings at any time.
+                        </p>
+                        <p class="text">
+                            <strong>We do not request:</strong> Location access, contact access, microphone access,
+                            camera access (except for selecting existing photos), or access to other apps.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Third-Party Services</h3>
+                        <p class="text">
+                            <strong>Within the App:</strong> We do not use any third-party analytics, advertising, or
+                            tracking services. The App operates entirely offline and does not connect to external
+                            services during normal operation.
+                        </p>
+                        <p class="text">
+                            <strong>Distribution Only:</strong> Google Play Services are used solely for app
+                            distribution through the Google Play Store. This is managed by Google and subject to their
+                            privacy policies.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Data Sharing & Selling</h3>
+                        <p class="text">
+                            <strong>We do not sell, rent, trade, or share your personal data with any third
+                                parties.</strong> Since all data is stored locally on your device, we don't have access
+                            to your resume information or personal details.
+                        </p>
+                        <p class="text">
+                            The only data sharing occurs when you voluntarily export and share your resume PDF files
+                            through your device's sharing capabilities.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Security Measures</h3>
+                        <p class="text">
+                            Security of your data is primarily achieved through local storage on your device:
+                        </p>
+                        <ul class="list">
+                            <li><strong>Local Storage:</strong> Data remains on your device and is subject to your
+                                device's security measures</li>
+                            <li><strong>No Network Transmission:</strong> Resume data is not transmitted over the
+                                internet during normal app operation</li>
+                            <li><strong>App Permissions:</strong> Minimal permission requests to reduce potential
+                                security risks</li>
+                        </ul>
+                        <p class="text">
+                            <strong>Your Responsibility:</strong> We recommend securing your device with a screen lock,
+                            keeping your operating system updated, and being cautious when sharing exported resume
+                            files.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Children's Privacy</h3>
+                        <p class="text">
+                            Resume Builder is not directed toward children under 13 years of age. Our Terms of Service
+                            require users to be at least 13 years old. We do not knowingly collect personal information
+                            from children under 13.
+                        </p>
+                        <p class="text">
+                            If you believe we have inadvertently collected information from a child under 13, please
+                            contact us immediately at <a
+                                href="mailto:abenezertadesse22@gmail.com">abenezertadesse22@gmail.com</a> so we can
+                            address the situation promptly.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">International Users & Legal Bases</h3>
+                        <p class="text">
+                            <strong>For users in the European Union (GDPR):</strong> Our legal basis for processing your
+                            data is your consent when you voluntarily enter information into the App, and our legitimate
+                            interest in providing resume building functionality.
+                        </p>
+                        <p class="text">
+                            <strong>For users in California (CCPA/CPRA):</strong> Since we don't collect personal
+                            information in the traditional sense (all data stays on your device), most CCPA requirements
+                            don't apply. However, you have full control over any data you enter.
+                        </p>
+                        <p class="text">
+                            Regardless of your location, you maintain complete control over your data through the App's
+                            built-in features.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Your Rights</h3>
+                        <p class="text">You have the following rights regarding your data:</p>
+                        <ul class="list">
+                            <li><strong>Access:</strong> View all your data within the App at any time</li>
+                            <li><strong>Correction:</strong> Edit and update any information directly in the App</li>
+                            <li><strong>Deletion:</strong> Delete individual resumes or all data through the App
+                                settings</li>
+                            <li><strong>Portability:</strong> Export your resumes as PDF files</li>
+                            <li><strong>Withdrawal of Consent:</strong> Stop using the App or uninstall it to cease all
+                                data processing</li>
+                        </ul>
+                        <p class="text">
+                            <strong>GDPR and CCPA Rights:</strong> If you need assistance with data rights or have
+                            concerns not addressable through the App, contact us at <a
+                                href="mailto:abenezertadesse22@gmail.com">abenezertadesse22@gmail.com</a>.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Changes to This Policy</h3>
+                        <p class="text">
+                            We may update this Privacy Policy from time to time to reflect changes in our practices or
+                            for legal reasons. When we make changes:
+                        </p>
+                        <ul class="list">
+                            <li>We will update the "Last Updated" date at the bottom of this policy</li>
+                            <li>Significant changes will be communicated through the App or App Store update notes</li>
+                            <li>The updated policy will be available on our website and within the App</li>
+                        </ul>
+                        <p class="text">
+                            Your continued use of the App after changes indicates your acceptance of the updated policy.
+                        </p>
+                    </div>
+                </section>
+
+                <section id="faq" class="section">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            Can I use Resume Builder completely offline?
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text">
+                                Yes, absolutely! Resume Builder is designed to work completely offline. All features,
+                                including creating, editing, and exporting resumes, work without an internet connection.
+                                Your data never leaves your device during normal operation.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            What happens to my data if I uninstall the app?
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text">
+                                When you uninstall Resume Builder, all your resume data stored locally on your device
+                                will be permanently deleted. Make sure to export any resumes you want to keep as PDF
+                                files before uninstalling. We recommend backing up important resumes to your preferred
+                                cloud storage or email them to yourself.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            How do I completely delete all my data?
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text">
+                                You can delete your data in two ways: (1) Use the "Clear All Data" option in the App
+                                settings to delete all resumes while keeping the App installed, or (2) Uninstall the App
+                                completely, which will remove all associated data from your device.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            How are refunds handled?
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text">
+                                All purchase transactions are handled by Google Play Store. Refund requests must be
+                                submitted through Google Play's refund system. We follow Google's refund policies and
+                                cannot process refunds directly. You can request a refund through Google Play within the
+                                eligible timeframe after purchase.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="terms" class="section">
+                    <h2 class="section-title">Terms Summary</h2>
+
+                    <div class="callout">
+                        <h3 class="callout-title">Quick Terms Overview</h3>
+                        <p class="callout-text">
+                            This is a simplified summary of our key terms. By using Resume Builder, you agree to these
+                            terms.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">License to Use</h3>
+                        <p class="text">
+                            We grant you a personal, non-exclusive, non-transferable license to use Resume Builder on
+                            your mobile device. You may create, edit, and export resumes for your personal or
+                            professional use.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">User Responsibilities</h3>
+                        <p class="text">You agree to:</p>
+                        <ul class="list">
+                            <li>Use the App for lawful purposes only</li>
+                            <li>Provide accurate information in your resumes</li>
+                            <li>Respect intellectual property rights when using templates</li>
+                            <li>Keep your device secure to protect your data</li>
+                            <li>Not attempt to reverse engineer or modify the App</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">No Warranty</h3>
+                        <p class="text">
+                            Resume Builder is provided "as is" without warranties of any kind. While we strive to
+                            provide a reliable service, we cannot guarantee the App will be error-free or always
+                            available. We recommend regularly backing up important resumes.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="subsection-title">Limitation of Liability</h3>
+                        <p class="text">
+                            To the maximum extent permitted by law, Yize Tech shall not be liable for
+                            any indirect, incidental, special, or consequential damages arising from your use of the
+                            App, including but not limited to data loss or employment outcomes.
+                        </p>
+                    </div>
+                </section>
+
+                <section id="contact" class="section">
+                    <h2 class="section-title">Contact Information</h2>
+
+                    <div class="contact-info">
+                        <p class="text">
+                            If you have questions about this Privacy Policy, need assistance with your data rights, or
+                            want to report a concern, please contact us:
+                        </p>
+                        <p>
+                            <a href="mailto:abenezertadesse22@gmail.com"
+                                class="contact-email">abenezertadesse22@gmail.com</a>
+                        </p>
+                        <p class="text">
+                            <strong>Company:</strong> Yize Tech<br>
+                            <strong>App:</strong> Resume Builder<br>
+                            <strong>Response Time:</strong> We aim to respond to all inquiries within 48 hours.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <p class="footer-text">
+                        © 2024 Yize Tech. All rights reserved.
+                    </p>
+                </div>
+                <div>
+                    <p class="footer-text">
+                        <a href="mailto:abenezertadesse22@gmail.com">abenezertadesse22@gmail.com</a> •
+                        Last updated: [LAST_UPDATED_DATE]
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
